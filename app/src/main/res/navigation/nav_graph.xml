@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/conversationsFragment">
+
+    <fragment android:id="@+id/conversationsFragment"
+        android:name="com.lora.disaster.ConversationsFragment"
+        android:label="LoRa Messenger">
+        <action android:id="@+id/to_chat"
+            app:destination="@id/chatFragment" />
+        <action android:id="@+id/to_discovery"
+            app:destination="@id/discoveryFragment" />
+        <action android:id="@+id/to_ai"
+            app:destination="@id/aiChatFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/chatFragment"
+        android:name="com.lora.disaster.ChatFragment"
+        android:label="Chat">
+        <argument android:name="conversationId"
+            app:argType="string" />
+        <argument android:name="displayName"
+            app:argType="string" />
+    </fragment>
+
+    <fragment android:id="@+id/discoveryFragment"
+        android:name="com.lora.disaster.DiscoveryFragment"
+        android:label="Discover Devices" />
+
+    <fragment android:id="@+id/aiChatFragment"
+        android:name="com.lora.disaster.AiChatFragment"
+        android:label="Disaster AI" />
+</navigation>

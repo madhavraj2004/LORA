@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.LoraApp" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Brand colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+        <item name="colorOnPrimaryContainer">@color/primary_dark</item>
+
+        <!-- Window -->
+        <item name="android:windowBackground">@color/bg_surface</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Default text appearance -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+
+        <!-- Remove default action bar (we use MaterialToolbar) -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+
+        <!-- Ripple color -->
+        <item name="colorControlHighlight">#1A1B6CA8</item>
+
+        <!-- FAB -->
+        <item name="floatingActionButtonStyle">
+            @style/Widget.LoraApp.FAB
+        </item>
+
+        <!-- Outlined button -->
+        <item name="materialButtonOutlinedStyle">
+            @style/Widget.LoraApp.Button.Outlined
+        </item>
+
+    </style>
+
+    <!-- FAB style -->
+    <style name="Widget.LoraApp.FAB"
+        parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/white</item>
+        <item name="elevation">4dp</item>
+    </style>
+
+    <!-- Outlined button -->
+    <style name="Widget.LoraApp.Button.Outlined"
+        parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="rippleColor">#1A1B6CA8</item>
+    </style>
+
+    <!-- Toolbar title -->
+    <style name="Widget.LoraApp.Toolbar.Title"
+        parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Toolbar subtitle -->
+    <style name="Widget.LoraApp.Toolbar.Subtitle"
+        parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/primary_light</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Base text appearance -->
+    <style name="TextAppearance.LoraApp" parent="TextAppearance.Material3.BodyMedium" />
+
+    <!-- Chat bubble text -->
+    <style name="TextAppearance.LoraApp.BubbleText">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <!-- Timestamp text -->
+    <style name="TextAppearance.LoraApp.Timestamp">
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/text_hint</item>
+    </style>
+
+    <!-- Conversation name -->
+    <style name="TextAppearance.LoraApp.ConvName">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Conversation last message -->
+    <style name="TextAppearance.LoraApp.ConvLast">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+</resources>

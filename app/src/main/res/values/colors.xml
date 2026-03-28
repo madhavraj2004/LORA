@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <!-- Primary brand -->
+    <color name="primary">#1B6CA8</color>
+    <color name="primary_dark">#155A8A</color>
+    <color name="primary_light">#B5D4F4</color>
+
+    <!-- Chat bubbles -->
+    <color name="bubble_out">#DCF8C6</color>
+    <color name="bubble_in">#FFFFFF</color>
+    <color name="bubble_ai">#EEEDFE</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#888888</color>
+    <color name="text_hint">#AAAAAA</color>
+    <color name="text_ai_purple">#3C3489</color>
+    <color name="text_ack_blue">#4FC3F7</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_chat">#F0F2F5</color>
+    <color name="bg_input">#F0F0F0</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_chip">#F1EFE8</color>
+
+    <!-- Status pills -->
+    <color name="pill_connected_bg">#EAF3DE</color>
+    <color name="pill_connected_text">#27500A</color>
+    <color name="pill_disconnected_bg">#F1EFE8</color>
+    <color name="pill_disconnected_text">#5F5E5A</color>
+
+    <!-- Avatar palette — cycles by device hash -->
+    <color name="avatar_blue">#185FA5</color>
+    <color name="avatar_teal">#0F6E56</color>
+    <color name="avatar_green">#3B6D11</color>
+    <color name="avatar_coral">#993C1D</color>
+    <color name="avatar_purple">#534AB7</color>
+    <color name="avatar_ai">#7F77DD</color>
+
+    <!-- RSSI bars -->
+    <color name="rssi_active">#1B6CA8</color>
+    <color name="rssi_inactive">#DDDDDD</color>
+
+    <!-- Dividers / borders -->
+    <color name="divider">#EEEEEE</color>
+    <color name="border">#DDDDDD</color>
+
+    <!-- White / black -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="avatar_size">46dp</dimen>
+    <dimen name="avatar_size_small">30dp</dimen>
+    <dimen name="bubble_max_width">260dp</dimen>
+    <dimen name="bubble_padding">10dp</dimen>
+    <dimen name="bubble_corner">12dp</dimen>
+    <dimen name="bubble_corner_sharp">2dp</dimen>
+    <dimen name="input_height">44dp</dimen>
+    <dimen name="send_btn_size">44dp</dimen>
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="conversation_item_height">72dp</dimen>
+    <dimen name="device_item_height">68dp</dimen>
+    <dimen name="chip_height">32dp</dimen>
+    <dimen name="badge_size">20dp</dimen>
+    <dimen name="rssi_bar_width">4dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+</resources>

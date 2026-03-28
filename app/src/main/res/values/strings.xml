@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LoRa Messenger</string>
+    <string name="scan_start">Start scan</string>
+    <string name="scan_stop">Stop scan</string>
+    <string name="connect_all">Connect all</string>
+    <string name="connected">Connected</string>
+    <string name="tap_to_connect">Tap to connect</string>
+    <string name="type_message">Type a message…</string>
+    <string name="ask_ai">Ask AI anything…</string>
+    <string name="ask_ai_btn">Ask AI</string>
+    <string name="broadcast">Broadcast all</string>
+    <string name="group_broadcast">Group broadcast</string>
+    <string name="disaster_ai">Disaster AI</string>
+    <string name="ai_subtitle">Phi-3 · offline · RAG active</string>
+    <string name="ai_loading">Loading Phi-3 model…</string>
+    <string name="ai_ready">Phi-3 · ready · RAG active</string>
+    <string name="search_hint">Search messages…</string>
+    <string name="no_devices">No LoRa devices found nearby</string>
+    <string name="ble_permission_needed">BLE permissions required for LoRa communication</string>
+    <string name="send">Send</string>
+    <string name="attach">Attach image</string>
+    <string name="discover">Discover</string>
+</resources>
