@@ -12,6 +12,7 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.INTERNET" />
 
     <application
         android:name=".App"
@@ -19,7 +20,9 @@
         android:label="LoRa Messenger"
         android:theme="@style/Theme.LoraApp">
 
-        <activity android:name=".MainActivity"
+        <!-- MainActivity is now the launcher — no download gate -->
+        <activity
+            android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -28,7 +31,7 @@
         </activity>
 
         <service
-            android:name=".BleConnectionService"
+            android:name=".LlmService"
             android:foregroundServiceType="connectedDevice"
             android:exported="false" />
 
